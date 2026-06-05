@@ -1,0 +1,34 @@
+{
+  "header": {
+    "version": "1.0",
+    "type": "actor",
+    "payloadChecksum": "0bf208a3aac57813e18732832240e81d4080837d35626256924e83164597542e",
+    "signatures": [
+      {
+        "keyId": "human:cagodoy",
+        "role": "author",
+        "notes": "Actor registration",
+        "signature": "CJcPINoj1IRfCGpL+x9O4CgKdiLIqsBCF2T+l1LOoWiX7XY5RiLry9cZxcrfDgNsI0OEJlsqW0Y9PbX6WggrAg==",
+        "timestamp": 1780693906
+      }
+    ]
+  },
+  "payload": {
+    "id": "human:cagodoy",
+    "type": "human",
+    "displayName": "cagodoy",
+    "publicKey": "0EUtrzuRvCRh3p2J9+fsY/bGCRks3upmS9pL0QLupMU=",
+    "roles": [
+      "admin",
+      "author",
+      "approver:product",
+      "approver:quality",
+      "developer"
+    ],
+    "status": "active",
+    "metadata": {
+      "joinedVia": "cli",
+      "joinedAt": "2026-06-05T21:11:46.091Z"
+    }
+  }
+}

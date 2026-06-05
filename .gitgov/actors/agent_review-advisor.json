@@ -1,0 +1,30 @@
+{
+  "header": {
+    "version": "1.0",
+    "type": "actor",
+    "payloadChecksum": "6474d6e6973de5748db1bf1465958184994012afd8f16ac9eaeb9b73aacfde6b",
+    "signatures": [
+      {
+        "keyId": "agent:review-advisor",
+        "role": "author",
+        "notes": "Actor registration",
+        "signature": "0+gCoM7ZiI1i486B6FMgE+j8UosxyHeEGlUb4p+RoxJewUnD2iSXB0umO3ftVSLKfG48lw2ame9kIMX+/ehPAQ==",
+        "timestamp": 1780693908
+      }
+    ]
+  },
+  "payload": {
+    "id": "agent:review-advisor",
+    "type": "agent",
+    "displayName": "Review Advisor",
+    "publicKey": "xhrrBwfzF914k+3o6LSO+OZKRVCAG77b6jOqGnlB+kM=",
+    "roles": [
+      "specialist"
+    ],
+    "status": "active",
+    "metadata": {
+      "joinedVia": "cli",
+      "joinedAt": "2026-06-05T21:11:48.840Z"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "header": {
+    "version": "1.0",
+    "type": "actor",
+    "payloadChecksum": "312addfaa1809b4c16f8ac6b27ced945e366a329cfa8f29a2a6d4a1a9121df33",
+    "signatures": [
+      {
+        "keyId": "agent:security-audit",
+        "role": "author",
+        "notes": "Actor registration",
+        "signature": "Q9vekyaPucrx6n4A6slrldwNg+ZzcZAdWpATFu84he5SMlW/CIIZiIddcpd9ZNCla9tDm46DaRiNSS36OXypAg==",
+        "timestamp": 1780693907
+      }
+    ]
+  },
+  "payload": {
+    "id": "agent:security-audit",
+    "type": "agent",
+    "displayName": "Security Audit",
+    "publicKey": "1wdfKVLysZbTtVD24XOkQCF9LKHFYWUqK/zAY49iN9w=",
+    "roles": [
+      "specialist"
+    ],
+    "status": "active",
+    "metadata": {
+      "joinedVia": "cli",
+      "joinedAt": "2026-06-05T21:11:47.770Z"
+    }
+  }
+}

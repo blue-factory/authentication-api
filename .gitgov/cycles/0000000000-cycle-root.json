@@ -1,0 +1,22 @@
+{
+  "header": {
+    "version": "1.0",
+    "type": "cycle",
+    "payloadChecksum": "85790bd36b127a5f3adb9a1e3cc4821fa4d1106f3093eab0c3635ef02050bed5",
+    "signatures": [
+      {
+        "keyId": "human:cagodoy",
+        "role": "author",
+        "notes": "Cycle created",
+        "signature": "q2hUsjlIg+HIzq/XtKUIZkP1PhsDVuUZHML6prM2STozH153FUwIKBkfYh60bJaf7rssXgHIW6VvgOY0od9aCw==",
+        "timestamp": 1780693906
+      }
+    ]
+  },
+  "payload": {
+    "id": "0000000000-cycle-root",
+    "title": "root",
+    "status": "planning",
+    "taskIds": []
+  }
+}

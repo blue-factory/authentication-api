@@ -1,0 +1,30 @@
+{
+  "header": {
+    "version": "1.0",
+    "type": "actor",
+    "payloadChecksum": "883774d1c91a231ad42352513d526665179f8b6c7055b662af4a2a67e4a938d5",
+    "signatures": [
+      {
+        "keyId": "agent:gitgov-audit",
+        "role": "author",
+        "notes": "Actor registration",
+        "signature": "Ha00YeONnrdHEwVh1inT3bpa05KBw3UUmv2mmYt6jBVHLT5qdgScgxJF/TDombyUGKmOs/t1I5Ox9QEZt+MsCw==",
+        "timestamp": 1780693906
+      }
+    ]
+  },
+  "payload": {
+    "id": "agent:gitgov-audit",
+    "type": "agent",
+    "displayName": "GitGov Audit",
+    "publicKey": "6WpoV8JzO/2nG2SnUp0a3tAVskumRhaybQSSWV4Th7E=",
+    "roles": [
+      "orchestrator"
+    ],
+    "status": "active",
+    "metadata": {
+      "joinedVia": "cli",
+      "joinedAt": "2026-06-05T21:11:46.457Z"
+    }
+  }
+}
