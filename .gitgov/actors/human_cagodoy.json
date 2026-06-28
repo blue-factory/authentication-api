@@ -2,14 +2,14 @@
   "header": {
     "version": "1.0",
     "type": "actor",
-    "payloadChecksum": "0bf208a3aac57813e18732832240e81d4080837d35626256924e83164597542e",
+    "payloadChecksum": "9545b51f03f6d535d52be90826dd75e3c0ef11668b3ac752212630fb6e15572c",
     "signatures": [
       {
         "keyId": "human:cagodoy",
         "role": "author",
-        "notes": "Actor registration",
-        "signature": "CJcPINoj1IRfCGpL+x9O4CgKdiLIqsBCF2T+l1LOoWiX7XY5RiLry9cZxcrfDgNsI0OEJlsqW0Y9PbX6WggrAg==",
-        "timestamp": 1780693906
+        "notes": "Key reconciliation",
+        "signature": "YZnAfgf6Lg/+PcFbXI5U/9hUlX+PRivpx3bAvB2452lescQ6Mc2xXqc4Mnw+fPdCru8LkTT53xqkenK9jbp6Aw==",
+        "timestamp": 1782657980
       }
     ]
   },
@@ -17,7 +17,7 @@
     "id": "human:cagodoy",
     "type": "human",
     "displayName": "cagodoy",
-    "publicKey": "0EUtrzuRvCRh3p2J9+fsY/bGCRks3upmS9pL0QLupMU=",
+    "publicKey": "8f72HloPZT1RptEXLTYuFG/yaVHn227IA3kO3t3G/nY=",
     "roles": [
       "admin",
       "author",
